@@ -1,16 +1,104 @@
-# React + Vite
+# 🎵 Spotify Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Spotify-inspired music streaming web application built using React and Tailwind CSS. This project replicates the core UI and music player functionality of Spotify, providing a responsive and interactive user experience.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🎧 Play, pause, and switch songs
+- ⏭️ Next and previous track controls
+- 📀 Album and playlist display
+- 🎵 Dynamic song information display
+- 📱 Fully responsive design
+- ⚡ Fast and smooth user interface
+- 🎨 Modern UI inspired by Spotify
+- 🔄 Real-time progress bar updates
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Frontend
+- React.js
+- Tailwind CSS
+- React Router DOM
 
-## Expanding the ESLint configuration
+### Other Tools
+- JavaScript (ES6+)
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+
+```bash
+src/
+├── assets/          # Images, icons, and song data
+├── components/      # Reusable UI components
+├── context/         # Context API for player state       
+├── App.jsx
+└── main.jsx
+```
+
+## ⚙️ Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/Chitranshu5497/Spotify-clone.git
+```
+
+2. Navigate to the project directory
+
+```bash
+cd Spotify-clone
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Start the development server
+
+```bash
+npm run dev
+```
+
+5. Open your browser and visit
+
+```bash
+http://localhost:5173
+```
+
+## 🎯 Learning Outcomes
+
+This project helped me gain hands-on experience with:
+
+- React Components
+- React Hooks (`useState`, `useEffect`, `useRef`)
+- Context API
+- React Router
+- State Management
+- Tailwind CSS
+- Responsive Web Design
+- Audio Handling in React
+
+## 🔮 Future Improvements
+
+- User Authentication
+- Backend Integration
+- Database Support
+- Playlist Creation
+- Search Functionality
+- Volume Control
+- Shuffle and Repeat Modes
+- Favorites / Liked Songs
+
+## 🤝 Contributing
+
+Contributions are welcome. Feel free to fork the repository and submit a pull request.
+
+## 📄 License
+
+This project is created for educational purposes and is not affiliated with Spotify.
+
+## 👨‍💻 Author
+
+**Chitranshu**
